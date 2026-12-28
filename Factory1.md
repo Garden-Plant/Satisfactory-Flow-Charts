@@ -2,10 +2,10 @@
 ```mermaid
 graph LR; 
 io[Iron Ore]-->ii[Iron Ingot]
-ii-->ip[Iron Plate]
-ii-->ir[Iron Rod]
-ir-->s[Screws]
-io-->si[Steel Ingot]
+ii-->|Constructor|ip[Iron Plate]
+ii-->|Constructor|ir[Iron Rod]
+ir-->|Constructor|s[Screws]
+io-->|Foundry|si[Steel Ingot]
 coal[Coal]-->si
 cato[Caterium Ore]-->cati[Caterium Ingot]
 ip-->rip[Reinforced Iron Plate]
